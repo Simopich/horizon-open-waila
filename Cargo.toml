@@ -1,0 +1,15 @@
+[package]
+name = "open_waila"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Clean-room, open-source WAILA/Jade-style HUD inspector for Horizon 26.4.1 with block, entity, container, energy, fluid, and zero-coupling cross-mod NBT inspection."
+
+[package.metadata.horizon]
+sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+[dev-dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api", features = ["testing"] }

@@ -1,0 +1,13 @@
+id = "open_waila"
+name = "Open WAILA"
+version = "0.1.0"
+description = "Clean-room, open-source WAILA/Jade-style HUD tooltip overlay for Horizon showing blocks, harvest info, mining progress, containers, energy, fluids, entities, and cross-mod NBT plugin data."
+authors = ["Simopich"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "1322aa2f956b182f817c23faca8816a11119418a6734dceef9091e00c8cedd37e05dd3da8f872ee05cd1b07cd73d3c285780afd461cc706216e30f55417f78a0"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
