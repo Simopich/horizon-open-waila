@@ -2,6 +2,13 @@
 
 A clean-room, open-source (**MIT**) WAILA / Jade-style HUD inspector for **Horizon `26.4.1`**, written in pure WebAssembly `horizon-mod-api` with 100% original code and pixel-art icon.
 
+## Why a New Mod?
+
+Existing WASM tooltip mods on Horizon are great, but lacked two things needed for a cohesive modded Skyblock ecosystem:
+
+1. **Permissive license (`MIT`):** Existing WASM alternatives (`gearbox_waila`, `jade_horizon`) use `CC-BY-NC-SA-4.0`, whereas Open WAILA is **MIT-licensed** so any modpack, server, or contributor can freely bundle, fork, and extend it without non-commercial restrictions.
+2. **Cross-mod integration:** Neither existing WASM option exposes a documented plugin contract for other mods to publish custom progress bars, transformation states, or custom lines (e.g. barrel composting/witch water, leaf infestation, simulation progress). Open WAILA provides a zero-coupling server-side NBT contract ([PLUGIN_API.md](PLUGIN_API.md)) alongside automatic `ENERGY` / `FLUIDS` / `ITEMS` capability bars.
+
 ## Features
 
 - **Clean HUD overlay** (`open_waila:tooltip` GUI layer) positioned at **Top Center**, **Top Left**, or **Top Right**.
